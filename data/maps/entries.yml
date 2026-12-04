@@ -1,17 +1,21 @@
+british-raj:
+  title: "British Raj"
+  desc: "Political divisions of the British Raj during the early 20th century."
+  licence: "CC BY-SA 4.0"
+  licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+  img: "british-raj"
 achaemenid:
   title: "Achaemenid Empire"
   desc: "The Achaemenid Empire at its height under Darius the Great"
   licence: "CC BY-SA 4.0"
   licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
   img: "achaemenid"
-
 dhofar:
   title: "Dhofar"
   desc: "A fictional emirate based in the remote southern Omani city of Salalah."
   licence: "CC BY-SA 4.0"
   licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
   img: "dhofar"
-
 galhat:
   title: Galhat
   desc: "Map of a small fictional country sprouting from the medieval trading port of Galhat."
